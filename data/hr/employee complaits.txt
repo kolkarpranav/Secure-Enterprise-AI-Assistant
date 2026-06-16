@@ -1,0 +1,13 @@
+Employee Complaints Log
+
+- Issue: Workload imbalance
+  Employee: Sneha Patil
+  Status: Resolved
+
+- Issue: System access delay
+  Employee: Amit Verma
+  Status: In Progress
+
+- Issue: Leave approval delay
+  Employee: Priya Mehta
+  Status: Resolved

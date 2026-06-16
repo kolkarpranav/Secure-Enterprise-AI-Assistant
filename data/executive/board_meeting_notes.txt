@@ -1,0 +1,15 @@
+Board Meeting Notes - Q1 2025
+
+Discussion Points:
+- Expansion strategy for US market
+- Budget allocation for AI/ML projects
+- Hiring strategy for next quarter
+
+Decisions:
+- Approved 30% budget increase for AI/ML department
+- Approved hiring of 50 new employees
+- Initiated partnership with global cloud provider
+
+Concerns:
+- Data security risks
+- Operational scalability

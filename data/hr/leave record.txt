@@ -1,0 +1,6 @@
+employee_id,name,leave_type,days_taken,remaining_leaves
+1001,Rahul Sharma,Casual,5,7
+1002,Priya Mehta,Sick,3,7
+1003,Amit Verma,Earned,10,5
+1004,Sneha Patil,Casual,2,10
+1005,Neha Joshi,Sick,4,6

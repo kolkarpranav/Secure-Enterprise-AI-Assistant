@@ -1,0 +1,8 @@
+{
+    "HR": ["public", "hr"],
+    "Finance": ["public", "finance"],
+    "AI_ML": ["public", "ai_ml"],
+    "Executive": ["public", "hr", "finance", "ai_ml", "executive"],
+    "Analytics": ["public", "ai_ml"],
+    "Cybersecurity": ["public", "ai_ml"]
+}

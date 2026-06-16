@@ -1,0 +1,15 @@
+Salary Structure - DataNova AI
+
+HR Department:
+- HR Executive: ₹40,000 – ₹70,000
+- HR Manager: ₹60,000 – ₹1,00,000
+
+Finance Department:
+- Analyst: ₹70,000 – ₹1,20,000
+- Manager: ₹1,00,000 – ₹1,80,000
+
+AI/ML Department:
+- Data Scientist: ₹1,20,000 – ₹2,50,000
+- ML Engineer: ₹1,50,000 – ₹3,00,000
+
+Note: Salary data is highly confidential.
